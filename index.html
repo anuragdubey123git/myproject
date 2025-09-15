@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Edulearnntech Technologies Pvt. Ltd.</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header id="top-header">
+<strong>  <em><h1>Edulearnntech Technologies Private Limited</h1></em></strong>
+  <marquee behavior="" direction="right">
+  <p style="color: rgb(255, 255, 255);" class="tagline">Step into Innovation & Learning — Transforming Ideas into Reality</p></marquee>
+</header>
+<!-- Navigation Bar -->
+
+<!-- Navigation Bar -->
+<!-- NAVBAR -->
+<nav>
+  <a href="#about" class="nav-btn">About</a>
+  <a href="#services" class="nav-btn">What We Do</a>
+  <a href="#provide" class="nav-btn">What We Provide</a>
+  <a href="#employees" class="nav-btn">Employees</a>
+  <a href="#trainers" class="nav-btn">Trainers</a>
+  <a href="#contact" class="nav-btn">Contact</a>
+  <button id="loginBtn" class="nav-btn">Login</button>
+</nav>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Admin Login</h2>
+    <form id="loginForm">
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+      <p id="loginMsg"></p>
+    </form>
+  </div>
+</div>
+<!-- 
+<span id="empCount">25</span>
+<span id="trainerCount">1000+</span> -->
+
+
+
+
+  <!-- Hero Section (Tagline) -->
+
+  <main>
+    <!-- HERO / ABOUT -->
+    <section id="about" class="panel active">
+      <div class="container hero">
+        <div class="hero-left">
+          <h2>Welcome to Edulearnntech</h2>
+          <p class="lead">At Edulearnntech Technologies, we provide corporate IT training, tailored software solutions, and end-to-end digital transformation. Our programs combine hands-on learning, real-world projects, and expert guidance, helping professionals and organizations achieve measurable results and stay ahead in today’s tech-driven world.</p>
+          <div class="hero-stats">
+            <div><strong id="empCountTop">0</strong><span>Employees</span></div>
+            <div><strong id="trainerCountTop">0</strong><span>Trainers</span></div>
+            <div><strong>100+</strong><span>Projects</span></div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <img src="images/officeimg.jpg" alt="office" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+<section id="services" class="panel">
+  <div class="container section-header">
+    <h2>What We Do</h2>
+    <p class="muted">We deliver end-to-end corporate IT solutions and training, including software development, consulting, and industry-focused workshops. Our services combine hands-on learning, real-world projects, and expert guidance, helping businesses and professionals enhance skills, adopt modern technologies, and drive growth. We focus on practical solutions, innovation, and measurable results to transform ideas into impactful outcomes.</p>
+  </div>
+
+  <div class="container grid cards-grid" id="servicesGrid">
+    <div class="service-card" onclick="showServiceDetail('training')">
+      <img src="images/corporateittraining.jpg" alt="Corporate IT Training">
+      <div class="card-body"><h3>Corporate IT Training</h3></div>
+    </div>
+    <div class="service-card" onclick="showServiceDetail('software')">
+      <img src="images/softwaredevelopment.avif" alt="Software Development">
+      <div class="card-body"><h3>Software Development</h3></div>
+    </div>
+    <div class="service-card" onclick="showServiceDetail('consulting')">
+      <img src="images/consultingservices.jpg" alt="Consulting Services">
+      <div class="card-body"><h3>Consulting Services</h3></div>
+    </div>
+    <div class="service-card" onclick="showServiceDetail('workshop')">
+      <img src="images/workshopseminar.jpg" alt="Workshops & Seminars">
+      <div class="card-body"><h3>Workshops & Seminars</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal for Services -->
+<div id="serviceModal" class="modal">
+  <div class="modal-inner">
+    <button class="modal-close" onclick="closeServiceModal()">✕</button>
+    <img id="serviceImg" src="" alt="">
+    <h3 id="serviceTitle"></h3>
+    <p id="serviceDesc"></p>
+  </div>
+</div>
+
+
+
+    <!-- PROVIDE -->
+  <section id="provide" class="panel">
+  <div class="container section-header">
+    <h2>What We Provide</h2>
+    <p class="muted">We offer comprehensive courses, personalized mentorship, and hands-on real-world projects designed to accelerate careers and develop industry-ready skills. Our programs focus on practical learning, advanced technologies, and expert guidance, ensuring learners gain the knowledge and experience needed to succeed in competitive professional environments.</p>
+  </div>
+
+  <div class="container grid cards-grid" id="provideGrid">
+    <div class="service-card" onclick="showProvideDetail('python')">
+      <img src="images/python.jpg" alt="Python Full Stack">
+      <div class="card-body"><h3>Python Full Stack</h3></div>
+    </div>
+    <div class="service-card" onclick="showProvideDetail('datascience')">
+      <img src="images/datascienceandAi.jpg" alt="Data Science & AI">
+      <div class="card-body"><h3>Data Science & AI</h3></div>
+    </div>
+    <div class="service-card" onclick="showProvideDetail('cloud')">
+      <img src="images/devops.jpg" alt="Cloud & DevOps">
+      <div class="card-body"><h3>Cloud & DevOps</h3></div>
+    </div>
+    <div class="service-card" onclick="showProvideDetail('frontend')">
+      <img src="images/frontend and backend.jpg" alt="Frontend & Backend">
+      <div class="card-body"><h3>Frontend & Backend</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal for Provide Section -->
+<div id="provideModal" class="modal">
+  <div class="modal-inner">
+    <button class="modal-close" onclick="closeProvideModal()">✕</button>
+    <img id="provideImg" src="" alt="">
+    <h3 id="provideTitle"></h3>
+    <p id="provideDesc"></p>
+  </div>
+</div>
+
+<section id="employees" class="panel">
+    <div class="container section-header">
+      <h2>Employees <small class="muted">(20-25)</small></h2>
+      <p class="muted">Meet our talented team of professionals.</p>
+    </div>
+
+    <!-- Employee Form -->
+    <div id="employeeFormCard" class="form-card">
+      <h2>Add Employee</h2>
+      <form id="employeeForm">
+        <label>Full Name</label>
+        <input type="text" id="empName" placeholder="Enter employee name" required>
+
+        <label>Designation</label>
+        <input type="text" id="empRole" placeholder="Enter designation" required>
+
+        <label>Email</label>
+        <input type="email" id="empEmail" placeholder="Enter email" required>
+
+        <label>Profile Photo</label>
+        <input type="file" id="empPhoto" accept="image/*">
+
+        <button type="submit" class="btn">Add Employee</button>
+      </form>
+    </div>
+
+    <!-- Employee List -->
+    <div class="cards-list" id="employeeList" aria-live="polite"></div>
+  </section>
+
+
+  <!-- Trainers -->
+  <section id="trainers" class="panel">
+    <div class="container section-header">
+      <h2>Trainers <small class="muted">(1000+)</small></h2>
+      <p class="muted">Our vast network of expert trainers across industries.</p>
+    </div>
+
+    <!-- Trainer Form -->
+    <div id="trainerFormCard" class="form-card">
+      <h2>Add Trainer</h2>
+      <form id="trainerForm">
+        <label>Full Name</label>
+        <input type="text" id="trName" placeholder="Enter trainer name" required>
+
+        <label>Expertise</label>
+        <input type="text" id="trExpertise" placeholder="Enter expertise area" required>
+
+        <label>Email</label>
+        <input type="email" id="trEmail" placeholder="Enter email" required>
+
+        <label>Experience</label>
+        <input type="text" id="trExperience" placeholder="Enter years of experience" required>
+
+        <label>Profile Photo</label>
+        <input type="file" id="trPhoto" accept="image/*">
+
+        <button type="submit" class="btn">Add Trainer</button>
+      </form>
+    </div>
+
+    <!-- Trainer List -->
+    <div class="cards-list" id="trainerList" aria-live="polite"></div>
+  </section>
+    <script src="script.js"></script>
+
+
+    <!-- EMPLOYEES -->
+    <!-- <section id="employees" class="panel">
+  <div class="container section-header">
+    <h2>Employees <small class="muted">(20-25)</small></h2>
+    <p class="muted">Meet our talented team of professionals.</p>
+  </div>
+
+  <div class="container grid two-col">
+     List of employees here -->
+  
+  <!-- </div>
+</section> -->
+
+        <!-- Form column -->
+        <!-- Employee Form -->
+<!-- <div id="employeeFormCard" style="display:none;" class="form-card">
+  <h2>Add Employee</h2>
+  <form id="employeeForm">
+   <label>Full Name</label>
+<input type="text" id="empName" placeholder="Enter employee name" required>
+
+<label>Designation</label>
+<input type="text" id="empRole" placeholder="Enter designation" required>
+
+<label>Email</label>
+<input type="email" id="empEmail" placeholder="Enter email" required>
+
+<label>Profile Photo</label>
+<input type="file" id="empPhoto" accept="image/*">
+
+
+    <div id="employeePreview"></div>
+
+    <button type="submit" class="btn">Add Employee</button>
+  </form>
+</div>
+
+
+        List column -->
+     
+      <!-- <div class="cards-list" id="employeeList" aria-live="polite"></div>  -->
+
+
+
+
+
+  <!-- Form to add trainer -->
+
+
+  <!-- Trainer Form -->
+<!-- <section id="trainers" class="panel">
+  <div class="container section-header">
+    <h2>Trainers <small class="muted">(1000+)</small></h2>
+    <p class="muted">Our vast network of expert trainers across industries.</p>
+  </div>
+  </section>
+
+  <div id="trainerFormCard" class="form-card">
+    <h2>Add Trainer</h2>
+    <form id="trainerForm">
+      <label>Full Name</label>
+      <input type="text" id="trName" placeholder="Enter trainer name" required>
+
+      <label>Expertise</label>
+      <input type="text" id="trExpertise" placeholder="Enter expertise area" required>
+
+      <label>Email</label>
+      <input type="email" id="trEmail" placeholder="Enter email" required>
+
+      <label>Experience</label>
+      <input type="text" id="trExperience" placeholder="Enter years of experience" required>
+
+      <label>Profile Photo</label>
+      <input type="file" id="trPhoto" accept="image/*">
+
+      <button type="submit" class="btn">Add Trainer</button>
+    </form>
+  </div>
+
+  <div class="cards-list" id="trainerList"></div>  -->
+
+
+
+
+
+    <!-- CONTACT -->
+   <section id="contact">
+  <div class="container contact-container">
+    
+    <!-- Contact Form -->
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h3>Our Address</h3>
+      <p>No. 5/3, 3rd Floor, Kundalahalli Gate, Varthur Main Road, Bangalore - 560037, opposite the SKR Convention Hall and next to AXIS Bank. The institute is also near the Biriyani Zone Building.  </p>
+      
+      <h3>Contact</h3>
+      <p>Email: info@edulearnntech.com</p>
+      <p>Phone: +91 9036524555</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  <footer class="site-footer">
+    
+    <div class="container">
+      <center><small>&copy;<span id="year"></span> Edulearnntech Technologies Pvt. Ltd. — All rights reserved</small></center>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+  
+</body>
+</html>
